@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        font-family: Mulish;
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f1f1f1;
+      }
+
+      header,
+      footer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 15px;
+        background-color: white;
+      }
+
+      header {
+        gap: 80px;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        width: 100%;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .card {
+        padding: 20px;
+        background-color: white;
+        border-radius: 5px;
+      }
+
+      /* tag  */
+      /* .clasee  */
+      /* #id */
+      a {
+        color: black;
+      }
+
+      #camera-icon {
+        margin-left: -125px;
+      }
+
+      #jojo-icon {
+        margin-right: -95px;
+      }
+
+      input {
+        width: 50%;
+        padding: 15px;
+      }
+
+      .container {
+        display: flex;
+        gap: 20px;
+      }
+
+      h2 {
+        align-self: flex-start;
+        margin-left: 125px;
+        margin-top: 35px;
+      }
+
+      h4 {
+        display: inline-block;
+        align-self: flex-start;
+        background-color: #f5f5f5;
+      }
+
+      footer {
+        margin-top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="camera.png" alt="" id="camera-icon" />
+      <a href="#">Home</a>
+      <a href="#">Galeria</a>
+      <input type="text" placeholder="Pesquise por imagens e coleções" />
+      <img src="Jojo.png" alt="" id="jojo-icon" />
+    </header>
+    <main>
+      <h2>Galeria</h2>
+
+      <div class="container">
+        <div class="card">
+          <img src="Workspace.png" alt="" />
+          <div>
+            <h3>Workspace elétrica</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Darkandred.png" alt="" />
+          <div>
+            <h3>Dark and red</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Organização.png" alt="" />
+          <div>
+            <h3>Organização e grids</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="card">
+          <img src="Colméia.png" alt="" />
+          <div>
+            <h3>Colméia</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Setup.png" alt="" />
+          <div>
+            <h3>Setup de escritor</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Ergonomia.png" alt="" />
+          <div>
+            <h3>Ergonomia e cores</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="card">
+          <img src="Show.png" alt="" />
+          <div>
+            <h3>Show de luzes</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Deep.png" alt="" />
+          <div>
+            <h3>Deep purple</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Multi.png" alt="" />
+          <div>
+            <h3>Multi-Screen</h3>
+            <h4>TAG</h4>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>@ 2025 - Web Gallery</footer>
+  </body>
+</html>
